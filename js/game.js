@@ -1116,7 +1116,9 @@
     // 「おおぐま座（北斗七星）」などはかっこの前で改行する
     $('taskName').textContent = name.replace('（', '\n（').replace(' (', '\n(');
     const main = name.replace(/[（(].*[）)]/, '').trim();
-    $('taskName').classList.toggle('long', T.lang === 'en' ? main.length > 9 : main.length > 5);
+    // 漢字・かな・ハングルは 1 字が大きいので、字数の基準を分ける
+    const wide = ['ja', 'zh-TW', 'ko'].includes(T.lang);
+    $('taskName').classList.toggle('long', wide ? main.length > 5 : main.length > 9);
   }
 
   function elapsedSec() {
@@ -1438,10 +1440,12 @@
 
   function fmtTime(ms) {
     const d = new Date(ms);
-    if (T.lang === 'en') {
-      return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
-    }
     const p = (n) => String(n).padStart(2, '0');
+    if (T.lang !== 'ja') {
+      try {
+        return d.toLocaleString(T.lang, { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false });
+      } catch (e) { /* 書式が使えないときは数字だけ */ }
+    }
     return `${d.getFullYear()}/${p(d.getMonth() + 1)}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
   }
 
@@ -1466,9 +1470,9 @@
     const t = elapsedSec();
     $('timerLabel').textContent = state.round ? `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}` : '';
     const latAbs = Math.abs(state.lat).toFixed(1);
-    const latS = T.lang === 'en' ? `${latAbs}°${state.lat >= 0 ? 'N' : 'S'}` : `${state.lat >= 0 ? '北緯' : '南緯'}${latAbs}°`;
+    const latS = T.lang === 'ja' ? `${state.lat >= 0 ? '北緯' : '南緯'}${latAbs}°` : `${latAbs}°${state.lat >= 0 ? 'N' : 'S'}`;
     const timeS = fmtTime(simNow()) + (state.timeOffset ? tr('setTimeMark') : '');
-    $('infoLoc').textContent = T.lang === 'en' ? `📍${locLabel()} (${latS})` : `📍${locLabel()}（${latS}）`;
+    $('infoLoc').textContent = T.lang === 'ja' ? `📍${locLabel()}（${latS}）` : `📍${locLabel()} (${latS})`;
     $('infoTime').textContent = `🕘${timeS}`;
     $('infoDir').textContent = `🧭${tr('viewDir', { dir: T.dir16(state.view.az), alt: Math.round(state.view.alt) })}`;
   }
@@ -1732,8 +1736,8 @@
     if (state.round) { setTaskName(state.round.con); updateTask(); }
     lastCompassAz = null;
   }
-  bind('btnLang', () => {
-    T.setLang(T.lang === 'ja' ? 'en' : 'ja');
+  $('langSel').addEventListener('change', (e) => {
+    T.setLang(e.target.value);
     applyLanguage();
   });
   presetSel.addEventListener('change', () => {

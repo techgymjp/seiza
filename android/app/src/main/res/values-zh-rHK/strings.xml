@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 繁體中文 の端末でのアプリ名 -->
+    <string name="app_name">星空尋找</string>
+    <string name="title_activity_main">星空尋找</string>
+</resources>

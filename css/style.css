@@ -79,7 +79,7 @@ body.playing #hud { display: flex; }
 #thumb[hidden] { display: none; }
 .task-text { min-width: 0; text-align: right; }
 #taskName { color: var(--gold); font-weight: bold; font-size: 1.5rem; line-height: 1.25; }
-#taskName.long { font-size: 1.2rem; }
+#taskName.long { font-size: 1.05rem; }
 #taskName { white-space: pre-line; word-break: keep-all; }
 .task-title { font-weight: bold; font-size: 0.95rem; line-height: 1.35; margin-top: 2px; }
 .task-sub { font-size: 0.9rem; color: var(--muted); margin-top: 2px; }
@@ -102,7 +102,7 @@ body.playing #hud { display: flex; }
 /* ---------- コンパス (右上) ---------- */
 #compass {
   position: fixed;
-  right: 10px;
+  inset-inline-end: 10px;
   top: calc(env(safe-area-inset-top) + 10px);
   display: flex;
   flex-direction: column;
@@ -227,12 +227,22 @@ body:not(.playing) .play-only { display: none; }
 }
 .card.wide { max-width: 720px; }
 .card { position: relative; }
-button.lang {
+label.lang {
   position: absolute;
   top: 10px;
-  right: 10px;
-  padding: 4px 10px;
+  inset-inline-end: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
   font-size: 0.8rem;
+  color: var(--muted);
+}
+label.lang select {
+  width: auto;
+  margin: 0;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  border-radius: 999px;
 }
 .card > * + * { margin-top: 12px; }
 h1 {
@@ -386,3 +396,14 @@ body.banner-space .overlay { padding-bottom: 70px; }
 .store-link b { font-size: 1rem; }
 .store-tm { margin: 4px 0 0; font-size: 0.65rem; color: var(--muted); }
 /* web-only:end */
+
+/* 言語ごとのフォント (その言語の文字をきれいに出せるものを先に) */
+html:lang(en), html:lang(es), html:lang(pt), html:lang(de), html:lang(fr), html:lang(it),
+html:lang(id), html:lang(ru), html:lang(vi), html:lang(tr) {
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+html:lang(ko) { --font: "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; }
+html:lang(zh-TW) { --font: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+html:lang(th) { --font: "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif; }
+html:lang(ar) { --font: "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif; }
+html[lang]:not(:lang(ja)) body { font-family: var(--font, sans-serif); }
