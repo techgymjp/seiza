@@ -68,7 +68,7 @@
     gaveUp: "ยอมแพ้",
     again: "เล่นอีกครั้ง",
     share: "📤 แชร์ผลลัพธ์",
-    shareText: "ฉันได้ {n} คะแนนใน Star Finder! 🌟\nกลุ่มดาวที่หาเจอ: {list}\n#StarFinder",
+    shareText: "ฉันได้ {n} คะแนนใน Star Finder! 🌟\nกลุ่มดาวที่หาเจอ: {list}\n#StarFinder #techgym",
     shareNone: "ไม่มี",
     copied: "คัดลอกผลลัพธ์แล้ว นำไปวางที่ไหนก็ได้เลย!",
     copyFail: "คัดลอกผลลัพธ์ไม่ได้",

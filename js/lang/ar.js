@@ -68,7 +68,7 @@
     gaveUp: "استسلمت",
     again: "العب مجددًا",
     share: "📤 شارك النتيجة",
-    shareText: "حصلت على {n} نقطة في Star Finder! 🌟\nالكوكبات التي وجدتها: {list}\n#StarFinder",
+    shareText: "حصلت على {n} نقطة في Star Finder! 🌟\nالكوكبات التي وجدتها: {list}\n#StarFinder #techgym",
     shareNone: "لا شيء",
     copied: "تم نسخ النتيجة. الصقها أينما تريد!",
     copyFail: "تعذّر نسخ النتيجة",

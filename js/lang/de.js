@@ -68,7 +68,7 @@
     gaveUp: "Aufgegeben",
     again: "Nochmal spielen",
     share: "📤 Ergebnis teilen",
-    shareText: "Ich habe {n} Punkte in Star Finder! 🌟\nGefundene Sternbilder: {list}\n#StarFinder",
+    shareText: "Ich habe {n} Punkte in Star Finder! 🌟\nGefundene Sternbilder: {list}\n#StarFinder #techgym",
     shareNone: "keine",
     copied: "Ergebnis kopiert. Füge es ein, wo du willst!",
     copyFail: "Ergebnis konnte nicht kopiert werden",

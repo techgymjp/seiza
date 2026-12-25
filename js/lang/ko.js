@@ -68,7 +68,7 @@
     gaveUp: "포기",
     again: "다시 하기",
     share: "📤 결과 공유",
-    shareText: "별자리 찾기에서 {n}점을 받았어요! 🌟\n찾은 별자리: {list}\n#별자리찾기",
+    shareText: "별자리 찾기에서 {n}점을 받았어요! 🌟\n찾은 별자리: {list}\n#별자리찾기 #techgym",
     shareNone: "없음",
     copied: "결과를 복사했어요. 원하는 곳에 붙여 넣으세요!",
     copyFail: "결과를 복사하지 못했어요",

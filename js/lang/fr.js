@@ -68,7 +68,7 @@
     gaveUp: "Abandon",
     again: "Rejouer",
     share: "📤 Partager",
-    shareText: "J'ai marqué {n} points dans Star Finder ! 🌟\nConstellations trouvées : {list}\n#StarFinder",
+    shareText: "J'ai marqué {n} points dans Star Finder ! 🌟\nConstellations trouvées : {list}\n#StarFinder #techgym",
     shareNone: "aucune",
     copied: "Résultat copié. Colle-le où tu veux !",
     copyFail: "Impossible de copier le résultat",

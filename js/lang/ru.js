@@ -68,7 +68,7 @@
     gaveUp: "Сдался",
     again: "Ещё раз",
     share: "📤 Поделиться",
-    shareText: "Мой результат в Star Finder — {n} очков! 🌟\nНайденные созвездия: {list}\n#StarFinder",
+    shareText: "Мой результат в Star Finder — {n} очков! 🌟\nНайденные созвездия: {list}\n#StarFinder #techgym",
     shareNone: "нет",
     copied: "Результат скопирован. Вставь его куда хочешь!",
     copyFail: "Не удалось скопировать результат",

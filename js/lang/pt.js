@@ -68,7 +68,7 @@
     gaveUp: "Desistiu",
     again: "Jogar de novo",
     share: "📤 Compartilhar",
-    shareText: "Fiz {n} pontos no Star Finder! 🌟\nConstelações encontradas: {list}\n#StarFinder",
+    shareText: "Fiz {n} pontos no Star Finder! 🌟\nConstelações encontradas: {list}\n#StarFinder #techgym",
     shareNone: "nenhuma",
     copied: "Resultado copiado. Cole onde quiser!",
     copyFail: "Não foi possível copiar o resultado",

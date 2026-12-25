@@ -68,7 +68,7 @@
     gaveUp: "Menyerah",
     again: "Main lagi",
     share: "📤 Bagikan hasil",
-    shareText: "Aku dapat skor {n} di Star Finder! 🌟\nRasi bintang yang ditemukan: {list}\n#StarFinder",
+    shareText: "Aku dapat skor {n} di Star Finder! 🌟\nRasi bintang yang ditemukan: {list}\n#StarFinder #techgym",
     shareNone: "tidak ada",
     copied: "Hasil disalin. Tempel di mana saja kamu mau!",
     copyFail: "Hasil gagal disalin",

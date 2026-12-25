@@ -68,7 +68,7 @@
     gaveUp: "ギブアップ",
     again: "もういちど",
     share: "📤 結果をシェア",
-    shareText: "「星座みつけ」で {n} 点！🌟\n見つけた星座: {list}\n#星座みつけ",
+    shareText: "「星座みつけ」で {n} 点！🌟\n見つけた星座: {list}\n#星座みつけ #techgym",
     shareNone: "なし",
     copied: "結果の文章をコピーしました。SNS などに貼りつけてね",
     copyFail: "コピーできませんでした",

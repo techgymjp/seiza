@@ -68,7 +68,7 @@
     gaveUp: "Pes edildi",
     again: "Tekrar oyna",
     share: "📤 Sonucu paylaş",
-    shareText: "Star Finder'da {n} puan aldım! 🌟\nBulduğum takımyıldızlar: {list}\n#StarFinder",
+    shareText: "Star Finder'da {n} puan aldım! 🌟\nBulduğum takımyıldızlar: {list}\n#StarFinder #techgym",
     shareNone: "yok",
     copied: "Sonuç kopyalandı. İstediğin yere yapıştır!",
     copyFail: "Sonuç kopyalanamadı",

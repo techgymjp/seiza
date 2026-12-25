@@ -68,7 +68,7 @@
     gaveUp: "放棄",
     again: "再玩一次",
     share: "📤 分享結果",
-    shareText: "我在「星空尋找」拿到了 {n} 分！🌟\n找到的星座：{list}\n#星空尋找",
+    shareText: "我在「星空尋找」拿到了 {n} 分！🌟\n找到的星座：{list}\n#星空尋找 #techgym",
     shareNone: "無",
     copied: "已複製結果，貼到任何地方分享吧！",
     copyFail: "無法複製結果",

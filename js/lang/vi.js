@@ -68,7 +68,7 @@
     gaveUp: "Bỏ cuộc",
     again: "Chơi lại",
     share: "📤 Chia sẻ kết quả",
-    shareText: "Mình được {n} điểm trong Star Finder! 🌟\nChòm sao đã tìm: {list}\n#StarFinder",
+    shareText: "Mình được {n} điểm trong Star Finder! 🌟\nChòm sao đã tìm: {list}\n#StarFinder #techgym",
     shareNone: "chưa có",
     copied: "Đã sao chép kết quả. Hãy dán vào bất cứ đâu bạn muốn!",
     copyFail: "Không sao chép được kết quả",

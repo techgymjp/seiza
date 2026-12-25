@@ -34,8 +34,8 @@
     { label: 'ニューヨーク', lat: 40.713, lon: -74.006 },
   ];
   const STORAGE_KEY = 'seiza-mitsuke-v1';
-  // シェアするときのURL (ゲームを紹介する記事)
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-seiza/';
+  // シェアするときのURL (Web 版のゲーム。GitHub Pages)
+  const SHARE_URL = 'https://techgymjp.github.io/seiza/';
 
   // ---------------------------------------------------------------
   // 恒星カタログと星座の対応づけ
